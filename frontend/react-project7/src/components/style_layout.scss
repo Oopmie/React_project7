@@ -1,0 +1,48 @@
+:root {
+    --gold-main: #B47B1B;
+    --gold-hover: #966412;
+    --gold-light: #E3C08D;
+    --bg-white: #FFFFFF;
+    --bg-light-gray: #F5F5F5;
+    --bg-dark: #141414;
+    --bg-dark-card: #1E1E1E;
+    --text-black: #181818;
+    --text-gray: #6E6E6E;
+    --text-light-gray: #B5B5B5;
+    --white: #FFFFFF;
+}
+
+@mixin df_row($height, $width) {
+    height: $height;
+    width: $width;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin df_col($height, $width) {
+    height: $height;
+    width: $width;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin gold_btn {
+    background-color: var(--gold-main);
+    color: var(--white);
+    border: none;
+    padding: 15px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+        background-color: var(--gold-hover);
+    }
+}

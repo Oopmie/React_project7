@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Urbanist', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* font */
+h1{
+  font-size: 60px;
+  font-weight: 700;
+  color: #222222;
+}
+h2{
+  font-size: 35px;
+  color: #222222;
+}
+h3{
+  font-size: 25px;
+  font-weight: normal;
+  color: #222222;
+}
+p{
+  font-size: 16px;
+  color: #222222;
+}
+span{
+  color: #1DBF73;
+}

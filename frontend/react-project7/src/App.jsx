@@ -1,14 +1,13 @@
-import { useState } from 'react'
-import './App.css'
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Page1 from './pages/page1/Page1.jsx';
 
-function App() {
-  return (
-    <>
-      <section>
-
-      </section>
-    </>
-  )
+export default function App() {
+    return (
+        <BrowserRouter>
+            <Routes>
+                <Route path="/" element={<Page1 />} />
+                {/* Сюда позже добавим маршрут для второй страницы (например, /menu) */}
+            </Routes>
+        </BrowserRouter>
+    );
 }
-
-export default App
