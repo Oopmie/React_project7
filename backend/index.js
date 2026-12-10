@@ -24,7 +24,7 @@ const pool = new Pool({
 
 const JWT_SECRET = process.env.JWT_SECRET || process.env.DB_SECRET
 
-if(!JWT_SECRET){
+if (!JWT_SECRET) {
     throw new Error('JWT_SECRET is required')
 }
 
@@ -48,6 +48,23 @@ app.get('/api/p1sec6', async (req, res) => {
     }
 });
 
+app.get('/api/p1sec8', async (req, res) => {
+    try {
+        const result = await pool.query('SELECT * FROM p1sec8 ORDER BY id ASD');
+        res.json(result.rows);
+    } catch (error) {
+        res.status(500).json({ error: `Server error ${error.message}`});
+    }
+});
+
+app.get('/api/p1sec9', async (req, res) => {
+    try {
+        const result = await pool.query('SELECT * FROM p1sec9 ORDER BY id ASC');
+        res.json(result.rows);
+    } catch (error) {
+        res.status(500).json({ error: `Server error ${error.message}` });
+    }
+});
 
 
 

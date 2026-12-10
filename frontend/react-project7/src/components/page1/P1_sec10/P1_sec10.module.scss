@@ -1,0 +1,92 @@
+@use '../../style_layout.scss' as st;
+
+.P1_sec10 {
+    width: 100%;
+    min-height: 35vh;
+    background-color: #111517;
+    background-image: url(../../../assets/p1sec10bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6vh 0;
+
+    .container {
+        @include st.df_row(auto, 80%);
+        align-items: end;
+
+        .left_cont {
+            width: 35%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1vh;
+
+            .subtitle {
+                font-family: 'Dancing Script', cursive;
+                font-size: 36px;
+                color: var(--gold-main);
+            }
+
+            h2 {
+                font-size: 36px;
+                font-weight: 700;
+                color: var(--white);
+            }
+        }
+
+        .right_cont {
+            width: 70%;
+            height: 100%;
+            display: flex;
+            justify-content: end;
+
+            .form {
+                width: 100%;
+                height: 70%;
+                display: flex;
+                flex-direction: row;
+                align-items: stretch;
+                gap: 1.5vw;
+
+                .fullInput {
+                    flex: 1;
+                    height: 70%;
+                    background-color: transparent;
+                    border: 2px solid rgba(255, 255, 255, 0.45);
+                    padding: 22px 22px;
+                    font-size: 20px;
+                    color: var(--white);
+                    outline: none;
+                    transition: border-color 0.2s ease;
+
+                    &::placeholder {
+                        color: var(--text-light-gray);
+                    }
+
+                    &:focus {
+                        border-color: var(--gold-main);
+                    }
+                }
+
+                .Btn {
+                    background-color: #E5BA7D;
+                    color: var(--white);
+                    border: none;
+                    padding: 16px 92px;
+                    font-size: 20px;
+                    font-weight: 700;
+                    letter-spacing: 1px;
+                    cursor: pointer;
+                    transition: background-color 0.2s ease;
+
+                    &:hover {
+                        background-color: var(--gold-main);
+                    }
+                }
+            }
+        }
+    }
+}

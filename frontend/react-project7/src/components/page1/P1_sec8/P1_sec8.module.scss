@@ -1,0 +1,85 @@
+@use '../../style_layout.scss' as st;
+
+.P1_sec8 {
+    width: 100%;
+    min-height: 75vh;
+    background-color: #111517;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .container {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6vh;
+
+        .titleBlock {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1vh;
+            text-align: center;
+
+            .subtitle {
+                font-family: 'Dancing Script', cursive;
+                font-size: 38px;
+                color: var(--gold-light);
+            }
+
+            h2 {
+                font-size: 40px;
+                font-weight: 700;
+                color: var(--white);
+            }
+        }
+
+        .reviewsSwiper {
+            width: 100%;
+
+            :global(.swiper-button-prev),
+            :global(.swiper-button-next) {
+                color: var(--white);
+                transition: color 0.2s ease, transform 0.2s ease;
+
+                &::after {
+                    font-size: 24px;
+                    font-weight: 700;
+                }
+
+                &:hover {
+                    color: var(--gold-main);
+                    transform: scale(1.15);
+                }
+            }
+
+            .slide {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 0 14vw;
+                gap: 3.5vh;
+
+                .reviewText {
+                    font-size: 22px;
+                    line-height: 1.7;
+                    color: var(--text-light-gray);
+                }
+
+                .kav {
+                    width: 42px;
+                    height: auto;
+                    object-fit: contain;
+                }
+
+                .customer {
+                    font-size: 26px;
+                    font-weight: 700;
+                    color: var(--white);
+                }
+            }
+        }
+    }
+}
