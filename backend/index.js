@@ -67,6 +67,17 @@ app.get('/api/p1sec9', async (req, res) => {
 });
 
 
+app.get('/api/p2sec2', async (req, res) => {
+    try {
+        const result = await pool.query('SELECT * FROM p2sec2 ORDER BY id ASC');
+        res.json(result.rows);
+    } catch (error) {
+        res.status(500).json({ error: `Server error ${error.message}` });
+    }
+});
+
+
+
 
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`)

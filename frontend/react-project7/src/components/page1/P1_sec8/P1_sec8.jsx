@@ -36,7 +36,7 @@ export default function P1_sec8() {
                         {offers.map((item) => (
                             <SwiperSlide key={item.id} className={classes.slide}>
                                 <p className={classes.reviewText}>{item.review}</p>
-                                <img src={Photos.kav} alt="" className={classes.kav} />
+                                <img src={Photos.kav} className={classes.kav} />
                                 <h3 className={classes.customer}>{item.customer}</h3>
                             </SwiperSlide>
                         ))}

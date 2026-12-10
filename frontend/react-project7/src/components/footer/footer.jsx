@@ -11,7 +11,7 @@ export default function Footer() {
                 <div className={classes.topRow}>
                     <div className={classes.left_cont}>
                         <NavLink to="/" className={classes.logo}>
-                            <img src={Photos.logo} alt="Exotic Indian Eats" />
+                            <img src={Photos.logo} />
                         </NavLink>
 
                         <p>
@@ -21,10 +21,10 @@ export default function Footer() {
                         </p>
 
                         <div className={classes.socials}>
-                            <a href="#" onClick={stub}><img src={Photos.fb} alt="facebook" /></a>
-                            <a href="#" onClick={stub}><img src={Photos.twi} alt="twitter" /></a>
-                            <a href="#" onClick={stub}><img src={Photos.insta} alt="instagram" /></a>
-                            <a href="#" onClick={stub}><img src={Photos.ytb} alt="youtube" /></a>
+                            <a href="#" onClick={stub}><img src={Photos.fb} /></a>
+                            <a href="#" onClick={stub}><img src={Photos.twi} /></a>
+                            <a href="#" onClick={stub}><img src={Photos.insta} /></a>
+                            <a href="#" onClick={stub}><img src={Photos.ytb} /></a>
                         </div>
                     </div>
 
@@ -46,7 +46,7 @@ export default function Footer() {
                                 Telangana, India, 500089
                             </p>
                             <p>+91 9515889944</p>
-                            <a href="mailto:design@chasvi.com">design@chasvi.com</a>
+                            <a href="">design@chasvi.com</a>
                         </div>
                     </div>
                 </div>

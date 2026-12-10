@@ -1,5 +1,5 @@
-import P1_sec1 from '../../components/page1/P1_sec1/P1_sec1.jsx';
-import P1_sec2 from '../../components/page1/P1_sec2/P1_sec2.jsx';
+import PageBanner from '../../components/Pagebanner/PageBanner.jsx';
+import P2_sec2 from '../../components/page2/P2_sec2/P2_sec2.jsx';
 import P1_sec3 from '../../components/page1/P1_sec3/P1_sec3.jsx';
 import P1_sec4 from '../../components/page1/P1_sec4/P1_sec4.jsx';
 import P1_sec5 from '../../components/page1/P1_sec5/P1_sec5.jsx';
@@ -13,8 +13,8 @@ import Footer from '../../components/Footer/Footer.jsx';
 export default function Page2() {
     return (
         <main>
-            <P1_sec1 />
-            <P1_sec2 />
+            <PageBanner title="Our Menu" />
+            <P2_sec2 />
             <P1_sec3 />
             <P1_sec4 />
             <P1_sec5 />
