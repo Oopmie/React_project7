@@ -1,0 +1,124 @@
+@use '../style_layout.scss' as st;
+
+.footer {
+    width: 100%;
+    background-color: #0D1114;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8vh 0 4vh 0;
+
+    .container {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        gap: 6vh;
+
+        .topRow {
+            @include st.df_row(auto, 100%);
+            align-items: flex-start;
+
+            .left_cont {
+                width: 40%;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 2.5vh;
+
+                .logo {
+                    display: flex;
+                    align-items: center;
+
+                    img {
+                        height: 6.5vh;
+                        object-fit: contain;
+                        filter: brightness(0) invert(1);
+                    }
+                }
+
+                p {
+                    font-size: 15px;
+                    line-height: 1.7;
+                    color: #9A9EA2;
+                }
+
+                .socials {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    gap: 1.2vw;
+                    margin-top: 1vh;
+
+                    a {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: transform 0.2s ease, opacity 0.2s ease;
+
+                        &:hover {
+                            transform: translateY(-2px);
+                            opacity: 0.8;
+                        }
+
+                        img {
+                            width: 18px;
+                            height: 18px;
+                            object-fit: contain;
+                        }
+                    }
+                }
+            }
+
+            .right_cont {
+                width: 46%;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+
+                .column {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: 1.6vh;
+
+                    h3 {
+                        font-size: 20px;
+                        font-weight: 700;
+                        color: var(--white);
+                    }
+
+                    .goldLine {
+                        width: 30px;
+                        height: 2px;
+                        background-color: var(--gold-main);
+                        margin-bottom: 1vh;
+                    }
+
+                    a,
+                    p {
+                        font-size: 15px;
+                        line-height: 1.6;
+                        color: #9A9EA2;
+                        text-decoration: none;
+                        transition: color 0.2s ease;
+                    }
+
+                    a:hover {
+                        color: var(--gold-main);
+                    }
+                }
+            }
+        }
+
+        .bottomRow {
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            padding-top: 3vh;
+
+            p {
+                font-size: 14px;
+                color: #9A9EA2;
+            }
+        }
+    }
+}

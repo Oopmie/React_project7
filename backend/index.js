@@ -50,7 +50,7 @@ app.get('/api/p1sec6', async (req, res) => {
 
 app.get('/api/p1sec8', async (req, res) => {
     try {
-        const result = await pool.query('SELECT * FROM p1sec8 ORDER BY id ASD');
+        const result = await pool.query('SELECT * FROM p1sec8 ORDER BY id ASC');
         res.json(result.rows);
     } catch (error) {
         res.status(500).json({ error: `Server error ${error.message}`});

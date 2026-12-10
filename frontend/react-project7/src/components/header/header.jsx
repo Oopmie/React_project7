@@ -4,6 +4,7 @@ import { Photos } from '../../Photos.js';
 
 export default function Header() {
     const active = ({ isActive }) => `${classes.navlink} ${isActive ? classes.active : ''}`;
+    const stub = (e) => e.preventDefault();
 
     return (
         <header className={classes.header}>
