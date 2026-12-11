@@ -76,7 +76,41 @@ app.get('/api/p2sec2', async (req, res) => {
     }
 });
 
+app.get('/api/p2sec3', async (req, res) => {
+    try {
+        const result = await pool.query('SELECT * FROM p2sec3 ORDER BY id ASC');
+        res.json(result.rows);
+    } catch (error) {
+        res.status(500).json({ error: `Server error ${error.message}` });
+    }
+});
 
+app.get('/api/p2sec4', async (req, res) => {
+    try {
+        const result = await pool.query('SELECT * FROM p2sec4 ORDER BY id ASC');
+        res.json(result.rows);
+    } catch (error) {
+        res.status(500).json({ error: `Server error ${error.message}` });
+    }
+});
+
+app.get('/api/p2sec5', async (req, res) => {
+    try {
+        const result = await pool.query('SELECT * FROM p2sec5 ORDER BY id ASC');
+        res.json(result.rows);
+    } catch (error) {
+        res.status(500).json({ error: `Server error ${error.message}` });
+    }
+});
+
+app.get('/api/p2sec6', async (req, res) => {
+    try {
+        const result = await pool.query('SELECT * FROM p2sec6 ORDER BY id ASC');
+        res.json(result.rows);
+    } catch (error) {
+        res.status(500).json({ error: `Server error ${error.message}` });
+    }
+});
 
 
 app.listen(PORT, () => {
