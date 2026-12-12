@@ -15,7 +15,7 @@ export default function P2_sec3() {
         <section className={classes.P2_sec3}>
             <div className={classes.container}>
                 <div className={classes.menuCard}>
-                    <h2 className={menuTitle}>Appertizer</h2>
+                    <h2 className={classes.menuTitle}>Appertizer</h2>
                     {menuItems.map((item) => (
                         <div key={item.id} className={classes.menuItem}>
                             <div className={classes.topRow}>
