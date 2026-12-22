@@ -46,6 +46,19 @@
                 color: var(--gold-main);
                 border-bottom: 2px solid var(--gold-main);
             }
+
+
+
         }
     }
+}
+
+.signBtn {
+    @include st.gold_btn;
+    padding: 10px 26px;
+    border-radius: 30px;
+    font-size: 15px;
+    text-decoration: none;
+    text-transform: none;
+    letter-spacing: 0;
 }

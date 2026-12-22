@@ -21,15 +21,20 @@ export default function Header() {
                         <>
                             <NavLink to="/" className={active}>Home</NavLink>
                             <NavLink to="/menu" className={active}>Our Menu</NavLink>
-                            <a href="#" onClick={(e) => e.preventDefault()} className={classes.navlink}>Gallery</a>
+                            <NavLink to="/gallery" className={active}>Gallery</NavLink>
                             <NavLink to="/about" className={active}>About Us</NavLink>
                             <NavLink to="/contact" className={active}>More</NavLink>
+                            <NavLink to="/register" className={classes.signBtn}>Sign In</NavLink>
                         </>
                     ) : (
                         <>
                             <NavLink to="/" className={active}>Home</NavLink>
                             <NavLink to="/menu" className={active}>Our Menu</NavLink>
+                            {isAbout ? (
                                 <NavLink to="/about" className={active}>About Us</NavLink>
+                            ) : (
+                                <NavLink to="/about" className={classes.navlink}>Reservation</NavLink>
+                            )}
                             <a href="#" onClick={(e) => e.preventDefault()} className={classes.navlink}>News</a>
                             <NavLink to="/contact" className={active}>More</NavLink>
                         </>

@@ -1,0 +1,113 @@
+@use '../style_layout.scss' as st;
+
+.authPage {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #cccccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .container {
+        width: 100%;
+        min-height: 75vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 6vh 0;
+
+        .authCard {
+            width: 38%;
+            min-width: 340px;
+            background-color: var(--white);
+            padding: 6vh 4vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2vh;
+
+            .subtitle {
+                font-family: 'Dancing Script', cursive;
+                font-size: 32px;
+                color: var(--gold-main);
+            }
+
+            h2 {
+                font-size: 34px;
+                font-weight: 700;
+                color: var(--text-black);
+                margin-bottom: 2vh;
+            }
+
+            .form {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 2vh;
+
+                input {
+                    width: 100%;
+                    padding: 14px 16px;
+                    border: 1px solid #D5D5D5;
+                    font-size: 15px;
+                    color: var(--text-black);
+                    outline: none;
+                    transition: border-color 0.2s ease;
+
+                    &:focus {
+                        border-color: var(--gold-main);
+                    }
+                }
+
+                .errorMsg {
+                    color: #D9534F;
+                    font-size: 14px;
+                    text-align: center;
+                }
+
+                .successMsg {
+                    color: #2E8B57;
+                    font-size: 14px;
+                    text-align: center;
+                }
+
+                .submitBtn {
+                    @include st.gold_btn;
+                    width: 100%;
+                    margin-top: 1vh;
+                }
+            }
+
+            .switchBox {
+                margin-top: 2.5vh;
+                padding-top: 2.5vh;
+                border-top: 1px solid var(--white);
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1.2vh;
+
+                p {
+                    font-size: 15px;
+                    color: var(--text-gray);
+                }
+
+                .switchBtn {
+                    padding: 10px 32px;
+                    border: 1.5px solid var(--gold-main);
+                    color: var(--gold-main);
+                    font-size: 15px;
+                    font-weight: 600;
+                    text-decoration: none;
+                    transition: all 0.2s ease;
+
+                    &:hover {
+                        background-color: var(--gold-main);
+                        color: var(--white);
+                    }
+                }
+            }
+        }
+    }
+}
