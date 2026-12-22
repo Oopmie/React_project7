@@ -3,7 +3,7 @@ import P3_sec2 from '../../components/page3/P3_sec2/P3_sec2.jsx';
 import P3_sec3 from '../../components/page3/P3_sec3/P3_sec3.jsx';
 import P3_sec4 from '../../components/page3/P3_sec4/P3_sec4.jsx';
 import P1_sec8 from '../../components/page1/P1_sec8/P1_sec8.jsx';
-import Footer from '../../components/Footer/Footer.jsx';
+import Footer from '../../components/footer/footer.jsx';
 
 export default function Page3() {
     return (

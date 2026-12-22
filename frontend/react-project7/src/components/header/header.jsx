@@ -1,5 +1,5 @@
 import { NavLink, useLocation } from 'react-router-dom';
-import classes from './Header.module.scss';
+import classes from './header.module.scss';
 import { Photos } from '../../Photos.js';
 
 export default function Header() {

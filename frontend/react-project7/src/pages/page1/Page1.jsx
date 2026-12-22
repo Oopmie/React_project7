@@ -8,7 +8,7 @@ import P1_sec7 from '../../components/page1/P1_sec7/P1_sec7.jsx';
 import P1_sec8 from '../../components/page1/P1_sec8/P1_sec8.jsx';
 import P1_sec9 from '../../components/page1/P1_sec9/P1_sec9.jsx';
 import P1_sec10 from '../../components/page1/P1_sec10/P1_sec10.jsx';
-import Footer from '../../components/Footer/Footer.jsx';
+import Footer from '../../components/footer/footer.jsx';
 
 export default function Page1() {
     return (
