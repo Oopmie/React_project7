@@ -1,27 +1,15 @@
 {
   "$schema": "https://vercel.sh",
   "services": {
-    "backend": {
-      "root": "backend",
-      "framework": "express"
-    },
     "react-project7": {
       "root": "frontend/react-project7",
-      "framework": "vite"
-    }
-  },
-  "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": {
-        "service": "backend"
-      }
+      "framework": "vite",
+      "routePrefix": "/"
     },
-    {
-      "source": "/(.*)",
-      "destination": {
-        "service": "react-project7"
-      }
+    "backend": {
+      "root": "backend",
+      "framework": "express",
+      "routePrefix": "/api"
     }
-  ]
+  }
 }
