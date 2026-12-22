@@ -1,0 +1,103 @@
+@use '../../style_layout.scss' as st;
+
+.P3_sec4 {
+    width: 100%;
+    min-height: 85vh;
+    background-color: #363938;
+    background-image: url(../../../assets/p3sec4bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8vh 0;
+
+    .container {
+        @include st.df_row(auto, 82%);
+
+        .left_cont {
+            width: 38%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 4.5vh;
+
+            .subtitle {
+                font-family: 'Dancing Script', cursive;
+                font-size: 34px;
+                color: var(--gold-light);
+            }
+
+            .list {
+                display: flex;
+                flex-direction: column;
+                gap: 3.5vh;
+
+                .item {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: flex-start;
+                    gap: 1.5vw;
+
+                    .iconCircle {
+                        width: 55px;
+                        height: 55px;
+                        border-radius: 50%;
+                        border: 2px solid var(--gold-light);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        flex-shrink: 0;
+                        margin-top: 2px;
+
+                        img {
+                            width: 35px;
+                            height: 35px;
+                            object-fit: contain;
+                        }
+                    }
+
+                    .info {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 1vh;
+
+                        h3 {
+                            font-size: 22px;
+                            font-weight: 700;
+                            color: var(--white);
+                        }
+
+                        p {
+                            font-size: 18px;
+                            line-height: 1.6;
+                            color: #B8BCBA;
+                        }
+                    }
+                }
+            }
+        }
+
+        .right_cont {
+            width: 56%;
+            display: flex;
+            justify-content: flex-end;
+
+            .videoBox {
+                width: 100%;
+                height: 54vh;
+                background-color: #888A89;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                clip-path: polygon(65px 0, 100% 0, 100% 100%, 0 100%, 0 65px);
+
+                .playBtn {
+                    width: 78px;
+                    height: 78px;
+                }
+            }
+        }
+    }
+}

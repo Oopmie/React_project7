@@ -1,0 +1,101 @@
+@use '../../style_layout.scss' as st;
+
+.P3_sec2 {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #111517;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10vh 0;
+
+    .container {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6vh;
+
+        .topRow {
+            @include st.df_row(auto, 100%);
+            align-items: flex-end;
+
+            .titleBlock {
+                width: 45%;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1vh;
+
+                .subtitle {
+                    font-family: 'Dancing Script', cursive;
+                    font-size: 36px;
+                    color: var(--gold-light);
+                }
+
+                h2 {
+                    font-size: 40px;
+                    font-weight: 700;
+                    line-height: 1.25;
+                    color: var(--white);
+                }
+            }
+
+            p {
+                width: 44%;
+                font-size: 20px;
+                line-height: 1.7;
+                color: var(--text-light-gray);
+            }
+        }
+
+        .imgWrapper {
+            width: 100%;
+            position: relative;
+
+            .imgBox {
+                width: 100%;
+                height: 56vh;
+                position: relative;
+                z-index: 2;
+                overflow: hidden;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    display: block;
+                }
+            }
+        }
+
+        .statsRow {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 10vw;
+            margin-top: 2vh;
+
+            .statItem {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 1.2vh;
+
+                span {
+                    font-size: 45px;
+                    font-weight: 700;
+                    color: #E5BA7D;
+                }
+
+                p {
+                    font-size: 20px;
+                    font-weight: 500;
+                    color: var(--white);
+                }
+            }
+        }
+    }
+}

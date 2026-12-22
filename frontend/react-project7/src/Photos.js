@@ -28,8 +28,33 @@ import strl from './assets/strl.png';
 import strr from './assets/strr.png';
 import twi from './assets/twi.png';
 import ytb from './assets/ytb.png';
+import p3sec2 from './assets/p3sec2.png';
+import p3sec2bg from './assets/p3sec2bg.png';
+import p3sec3bg from './assets/p3sec3bg.png';
+import p1sec9bg from './assets/p1sec9bg.png';
+import p2sec3 from './assets/p2sec3.png';
+import p2sec4 from './assets/p2sec4.png';
+import p2sec5 from './assets/p2sec5.png';
+import p2sec6 from './assets/p2sec6.png';
+import playBtn from './assets/playBtn.png';
+import p4sec2 from './assets/p4sec2.png';
+import line from './assets/line.png';
+import v1 from './assets/v1.png';
+import v2 from './assets/v2.png';
+import v3 from './assets/v3.png';
 
 export const Photos = {
+    v1,
+    v2,
+    v3,
+    p4sec2,
+    line,
+    p1sec9bg,
+    p2sec3,
+    p2sec4,
+    p2sec5,
+    p2sec6,
+    playBtn,
     fb,
     headerbg,
     headerimg,
@@ -60,4 +85,7 @@ export const Photos = {
     strr,
     twi,
     ytb,
+    p3sec2,
+    p3sec2bg,
+    p3sec3bg,
 };

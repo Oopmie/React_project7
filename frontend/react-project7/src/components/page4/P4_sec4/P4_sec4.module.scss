@@ -1,0 +1,76 @@
+@use '../../style_layout.scss' as st;
+
+.P4_sec4 {
+    width: 100%;
+    min-height: 75vh;
+    background-color: #111517;
+    background-image: url(../../../assets/p4sec4bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8vh 0;
+
+    .container {
+        @include st.df_row(auto, 82%);
+
+        .left_cont {
+            width: 38%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2.5vh;
+
+            .subtitle {
+                font-family: 'Dancing Script', cursive;
+                font-size: 35px;
+                color: var(--gold-light);
+            }
+
+            h2 {
+                font-size: 38px;
+                font-weight: 700;
+                line-height: 1.25;
+                color: var(--white);
+            }
+
+            p {
+                font-size: 20px;
+                line-height: 1.7;
+                color: var(--text-light-gray);
+            }
+
+            .orderBtn {
+                margin-top: 2vh;
+                background-color: #E5BA7D;
+                color: var(--white);
+                border: none;
+                padding: 15px 42px;
+                font-size: 15px;
+                font-weight: 700;
+                letter-spacing: 1px;
+                cursor: pointer;
+                transition: background-color 0.2s ease;
+
+                &:hover {
+                    background-color: var(--gold-main);
+                }
+            }
+        }
+
+        .right_cont {
+            width: 55%;
+            display: flex;
+            justify-content: flex-end;
+
+            .photoBox {
+                width: 100%;
+                height: 52vh;
+                background-color: #C4C4C4;
+                clip-path: polygon(65px 0, 100% 0, 100% 100%, 0 100%, 0 65px);
+            }
+        }
+    }
+}
