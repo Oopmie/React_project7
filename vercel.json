@@ -1,15 +1,27 @@
 {
-  "$schema": "https://vercel.sh",
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "react-project7": {
       "root": "frontend/react-project7",
-      "framework": "vite",
-      "routePrefix": "/"
+      "framework": "vite"
     },
     "backend": {
       "root": "backend",
-      "framework": "express",
-      "routePrefix": "/api"
+      "framework": "express"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "backend"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "react-project7"
+      }
+    }
+  ]
 }
